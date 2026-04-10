@@ -1,0 +1,94 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urdu-poetry-generation"
+version = "1.0.0"
+description = "Deep Learning models for Urdu poetry text generation using RNN, LSTM, and Transformers"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = [
+    "deep-learning",
+    "text-generation",
+    "urdu",
+    "poetry",
+    "rnn",
+    "lstm",
+    "transformer",
+    "nlp"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+dependencies = [
+    "numpy==1.24.3",
+    "pandas==2.0.3",
+    "matplotlib==3.7.2",
+    "seaborn==0.12.2",
+    "tensorflow==2.13.0",
+    "datasets==2.13.1",
+    "tqdm==4.66.1",
+    "scikit-learn==1.3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter==1.0.0",
+    "jupyterlab==4.0.4",
+    "black==23.9.1",
+    "flake8==6.1.0",
+    "pylint==2.17.4",
+]
+
+[project.urls]
+Repository = "https://github.com/yourusername/urdu-poetry-generation"
+Homepage = "https://github.com/yourusername/urdu-poetry-generation"
+Documentation = "https://github.com/yourusername/urdu-poetry-generation/blob/main/README.md"
+
+[tool.setuptools]
+packages = ["poetry_generation"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.black]
+line-length = 100
+target-version = ['py38']
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
+
+[tool.pylint.messages_control]
+disable = [
+    "C0330", "C0326",
+]
+
+[tool.pylint.format]
+max-line-length = 100
